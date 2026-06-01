@@ -1,0 +1,165 @@
+Enlace,Canales_Ocupados,Canales_Libres,Detalle_Canales
+Luis Piedrabuena - Puerto San Julian,3,35,"[2, 9, 12]"
+Las Armas - Mar Del Plata,17,21,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]"
+Bella Vista - Corrientes,3,35,"[1, 11, 12]"
+Caleta Olivia - Pico Truncado,1,37,[11]
+Caleta Olivia - Comodoro Rivadavia,4,34,"[1, 2, 9, 11]"
+Bella Vista - Goya,3,35,"[3, 11, 12]"
+San Marcos - Villa Maria,4,34,"[5, 6, 9, 14]"
+Catriel - Santa Isabel,0,38,[]
+Choele Choel - General Roca,4,34,"[1, 2, 5, 8]"
+Alto Río Senguer - José de San Martín,7,31,"[2, 3, 7, 9, 10, 12, 13]"
+Esquel - Tecka,7,31,"[2, 3, 7, 9, 10, 12, 13]"
+Puerto Madryn - Sierra Grande,5,33,"[1, 4, 8, 9, 11]"
+Benavidez - Lujan,0,38,[]
+Abasto - Chascomus,14,24,"[1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17]"
+Santiago del Estero - Tucuman,2,36,"[12, 14]"
+Presidencia Roque Saenz Peña - San Jose de Metan,1,37,[12]
+Choromoro - Tucuman,2,36,"[12, 14]"
+Rosario - San Nicolas,2,36,"[5, 6]"
+Ituzaingo - Posadas,1,37,[13]
+San Juan - Serrezuela,0,38,[]
+San Antonio Oeste - Viedma,1,37,[12]
+Arroyito (Nqn) - Neuquen,5,33,"[1, 2, 5, 7, 8]"
+Corrientes - Resistencia,3,35,"[1, 11, 12]"
+Arroyito (Nqn) - Picún Leufú,4,34,"[1, 2, 5, 7]"
+Arroyito - Cordoba,7,31,"[1, 2, 3, 4, 5, 8, 13]"
+Arroyito - San Francisco,6,32,"[1, 2, 3, 4, 5, 8]"
+Paso de Los Libres - San Jose,6,32,"[1, 2, 3, 9, 10, 13]"
+Bahia Blanca - Tres Arroyos,14,24,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 17]"
+Esperanza (StaCruz) - Rio Gallegos,5,33,"[1, 2, 3, 7, 12]"
+Chucul - Hernando,10,28,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 13]"
+Frias - Santiago del Estero,2,36,"[12, 14]"
+Benavidez - San Antonio De Areco,11,27,"[1, 3, 4, 5, 6, 7, 8, 11, 12, 14, 16]"
+La Falda - Serrezuela,0,38,[]
+Las Heras - Pico Truncado,1,37,[11]
+Concordia - Parana,1,37,[4]
+Baradero - San Pedro BsAs,1,37,[5]
+Campana - Zarate,4,34,"[1, 9, 10, 13]"
+Abasto - Marcos Paz,14,24,"[1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17]"
+Benavidez - Marcos Paz,13,25,"[1, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 16, 17]"
+Cordoba - Manfredi,7,31,"[4, 5, 6, 7, 8, 9, 14]"
+Picún Leufú - Piedra del Aguila,5,33,"[1, 4, 5, 6, 7]"
+Concepcion del Uruguay - Rosario,2,36,"[2, 3]"
+Estacion Cullen - San Sebastian,4,34,"[1, 2, 3, 9]"
+Posadas - San Jose,3,35,"[1, 9, 13]"
+Comodoro Rivadavia - Rawson,4,34,"[1, 2, 9, 11]"
+Neuquen - Sargento Vidal,0,38,[]
+Embarcacion - Lib Gral San Martin,0,38,[]
+General Alvear - San Rafael,1,37,[2]
+Mendoza - Tunuyan,8,30,"[1, 2, 4, 5, 6, 7, 9, 13]"
+Gobernador Gregores - Tres lagos,7,31,"[1, 2, 3, 7, 9, 12, 13]"
+José de San Martín - Tecka,7,31,"[2, 3, 7, 9, 10, 12, 13]"
+Leones - Villa Maria,3,35,"[4, 7, 8]"
+Arrecifes - San Antonio De Areco,11,27,"[1, 3, 4, 5, 6, 7, 8, 11, 12, 14, 16]"
+Rio Grande - San Sebastian,2,36,"[3, 9]"
+El Calafate - Tres lagos,7,31,"[1, 2, 3, 7, 9, 12, 13]"
+Tolhuin - Usuahia,2,36,"[3, 9]"
+Choele Choel - Rio Colorado,3,35,"[2, 5, 8]"
+El Condor - Rio Gallegos,5,33,"[1, 2, 3, 7, 9]"
+Goya - La Paz,4,34,"[1, 3, 11, 12]"
+El Calafate - Esperanza (StaCruz),6,32,"[1, 2, 3, 7, 9, 12]"
+Tostado - Vera,2,36,"[1, 8]"
+Baradero - Zarate,0,38,[]
+Chos Malal - Zapala,8,30,"[1, 2, 4, 5, 6, 8, 9, 13]"
+Cap Juan Page - Las Lomitas,0,38,[]
+San Rafael - Tunuyan,7,31,"[1, 4, 5, 6, 7, 9, 13]"
+Bahia Blanca - Viedma,1,37,[12]
+Dolores - Las Armas,13,25,"[1, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17]"
+Mendoza - Santa Rosa,8,30,"[1, 2, 4, 5, 6, 7, 9, 13]"
+Bolivar - Pehuajo,0,38,[]
+Abasto - La Plata,0,38,[]
+Cordoba - La Falda,1,37,[8]
+San Nicolas - San Pedro BsAs,2,36,"[5, 6]"
+Choromoro - San Jose de Metan,3,35,"[1, 12, 14]"
+El Foyel - Epuyén,8,30,"[2, 3, 7, 9, 10, 12, 13, 16]"
+CABA - La Plata,0,38,[]
+San Fabian - Santa Fe,7,31,"[1, 3, 5, 6, 7, 11, 12]"
+Concepcion del Uruguay - Concordia,6,32,"[1, 2, 3, 9, 10, 13]"
+Mar Del Plata - Tres Arroyos,14,24,"[1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 16, 17]"
+Las Heras - Perito Moreno,1,37,[11]
+General Conesa - San Antonio Oeste,10,28,"[1, 3, 4, 5, 6, 7, 9, 10, 11, 16]"
+Cap Juan Page - Embarcacion,0,38,[]
+General Roca - Neuquen,5,33,"[1, 2, 5, 7, 8]"
+Chascomus - Dolores,13,25,"[1, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17]"
+Dina Huapi - Piedra del Aguila,4,34,"[1, 4, 6, 7]"
+Chivilcoy - Mercedes,0,38,[]
+Puerto Madryn - Trelew,4,34,"[1, 4, 9, 11]"
+Salta - San Jose de Metan,2,36,"[1, 14]"
+Malargue - San Rafael,8,30,"[1, 2, 4, 5, 6, 7, 9, 13]"
+Salta - San Salvador de Jujuy,1,37,[1]
+Alto Río Senguer - Río Mayo,7,31,"[1, 2, 3, 7, 9, 12, 13]"
+Concordia - Paso de Los Libres,6,32,"[1, 2, 3, 9, 10, 13]"
+General Conesa - Rio Colorado,9,29,"[1, 3, 4, 6, 7, 9, 10, 11, 16]"
+Corralito - Hernando,10,28,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 13]"
+Arrecifes - Pergamino,12,26,"[1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 16]"
+Resistencia - Vera,2,36,"[1, 8]"
+La Paz - Parana,5,33,"[1, 3, 6, 11, 12]"
+Presidencia Roque Saenz Peña - Resistencia,1,37,[12]
+Caleta Olivia - Jaramillo,2,36,"[2, 9]"
+Cañada De Gomez - San Marcos,4,34,"[5, 6, 9, 14]"
+Mar Del Plata - Tandil,3,35,"[1, 7, 14]"
+Corrientes - Ituzaingo,0,38,[]
+Las Toninas - Pinamar,2,36,"[5, 8]"
+Rafaela - San Francisco,6,32,"[1, 2, 3, 4, 5, 8]"
+Ceres - Sunchales,2,36,"[7, 8]"
+Rio Grande - Tolhuin,2,36,"[3, 9]"
+San Antonio Oeste - Sierra Grande,5,33,"[1, 4, 8, 9, 11]"
+Junin de los Andes - San Martín de los Andes,8,30,"[1, 2, 4, 5, 6, 8, 9, 13]"
+Bolivar - Olavarria,1,37,[2]
+Cordoba - Jesus Maria,2,36,"[5, 14]"
+Lujan - Mercedes,2,36,"[2, 4]"
+El Foyel - San Carlos de Bariloche,9,29,"[1, 2, 3, 7, 9, 10, 12, 13, 16]"
+Chucul - Villa Mercedes,10,28,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 13]"
+Benavidez - CABA,1,37,[1]
+General Alvear - Santa Isabel,0,38,[]
+San Juan - Villa Media Agua,0,38,[]
+Bajo Caracoles - Perito Moreno,8,30,"[1, 2, 3, 7, 9, 11, 12, 13]"
+Manfredi - Villa Maria,7,31,"[4, 5, 6, 7, 8, 9, 14]"
+Cañada De Gomez - Leones,2,36,"[4, 8]"
+Formosa - Resistencia,1,37,[11]
+Rafaela - Sunchales,3,35,"[3, 7, 8]"
+San Luis - Villa Mercedes,9,29,"[1, 2, 3, 4, 5, 6, 7, 9, 13]"
+Rosario - San Fabian,7,31,"[1, 3, 5, 6, 7, 11, 12]"
+San Martín de los Andes - Villa Langostura,8,30,"[1, 2, 4, 5, 6, 8, 9, 13]"
+Nueve De Julio - Pehuajo,0,38,[]
+Catriel - Sargento Vidal,0,38,[]
+Dina Huapi - Villa Langostura,9,29,"[1, 2, 4, 5, 6, 7, 8, 9, 13]"
+Parana - Santa Fe,6,32,"[1, 3, 4, 6, 11, 12]"
+El Condor - Estacion Cullen,5,33,"[1, 2, 3, 7, 9]"
+Benavidez - Campana,7,31,"[1, 4, 7, 9, 10, 13, 17]"
+Cordoba - Corralito,10,28,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 13]"
+Azul - Olavarria,2,36,"[1, 2]"
+Rafaela - Santa Fe,3,35,"[4, 5, 7]"
+Ceres - Tostado,1,37,[8]
+Luis Piedrabuena - Rio Gallegos,2,36,"[9, 12]"
+Epuyén - Esquel,7,31,"[2, 7, 9, 10, 12, 13, 16]"
+Aguada Cecilio - Dina Huapi,8,30,"[1, 3, 5, 7, 8, 10, 12, 16]"
+Buta Ranquil - Malargue,8,30,"[1, 2, 4, 6, 7, 8, 9, 13]"
+Mar Del Plata - Pinamar,0,38,[]
+Bajo Caracoles - Gobernador Gregores,8,30,"[1, 2, 3, 7, 9, 11, 12, 13]"
+Dean Funes - Frias,3,35,"[5, 12, 14]"
+Bahia Blanca - Rio Colorado,12,26,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16]"
+Pergamino - Rosario,13,25,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 16]"
+Dean Funes - Jesus Maria,3,35,"[5, 12, 14]"
+Junin de los Andes - Zapala,8,30,"[1, 2, 4, 5, 6, 8, 9, 13]"
+Abasto - Las Toninas,2,36,"[5, 8]"
+Cañada De Gomez - Rosario,7,31,"[3, 4, 5, 6, 8, 9, 14]"
+Buta Ranquil - Chos Malal,9,29,"[1, 2, 4, 5, 6, 7, 8, 9, 13]"
+Mendoza - Villa Tulumaya,0,38,[]
+Dina Huapi - San Carlos de Bariloche,9,29,"[1, 2, 3, 7, 9, 10, 12, 13, 16]"
+Villa Media Agua - Villa Tulumaya,0,38,[]
+Perito Moreno - Río Mayo,7,31,"[1, 2, 3, 7, 9, 12, 13]"
+Bragado - Nueve De Julio,0,38,[]
+Azul - Tandil,3,35,"[1, 7, 14]"
+Cañuelas - Lujan,2,36,"[2, 4]"
+Aguada Cecilio - San Antonio Oeste,7,31,"[3, 5, 7, 8, 10, 12, 16]"
+Rawson - Trelew,4,34,"[1, 4, 9, 11]"
+Jaramillo - Puerto San Julian,2,36,"[2, 9]"
+Formosa - Las Lomitas,1,37,[11]
+San Pedro Jujuy - San Salvador de Jujuy,1,37,[1]
+Concepcion del Uruguay - Zarate,4,34,"[1, 9, 10, 13]"
+Abasto - Cañuelas,2,36,"[2, 4]"
+San Luis - Santa Rosa,8,30,"[1, 2, 4, 5, 6, 7, 9, 13]"
+Lib Gral San Martin - San Pedro Jujuy,0,38,[]
+Bragado - Chivilcoy,0,38,[]

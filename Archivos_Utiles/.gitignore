@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL support
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+entorno/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+#Mios
+Pasos_Antigravity.md
